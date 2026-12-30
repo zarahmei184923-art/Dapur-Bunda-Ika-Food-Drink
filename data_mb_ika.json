@@ -1,0 +1,268 @@
+[
+  {
+    "id": 1,
+    "nama": "Mie pangsit dower",
+    "kategori": "Makanan",
+    "harga": 10000,
+    "stok": 20
+  },
+  {
+    "id": 2,
+    "nama": "Wonton dower",
+    "kategori": "Makanan",
+    "harga": 10000,
+    "stok": 20
+  },
+  {
+    "id": 3,
+    "nama": "Bakso Aci komplit",
+    "kategori": "Makanan",
+    "harga": 10000,
+    "stok": 15
+  },
+  {
+    "id": 4,
+    "nama": "Pempek",
+    "kategori": "Makanan",
+    "harga": 10000,
+    "stok": 15
+  },
+  {
+    "id": 5,
+    "nama": "Cireng isi (/pcs)",
+    "kategori": "Makanan",
+    "harga": 2000,
+    "stok": 50
+  },
+  {
+    "id": 6,
+    "nama": "Cireng bumbu rujak",
+    "kategori": "Makanan",
+    "harga": 5000,
+    "stok": 25
+  },
+  {
+    "id": 7,
+    "nama": "Risol all varian (/pcs)",
+    "kategori": "Makanan",
+    "harga": 2000,
+    "stok": 50
+  },
+  {
+    "id": 8,
+    "nama": "Tempura Chilli oil",
+    "kategori": "Makanan",
+    "harga": 5000,
+    "stok": 25
+  },
+  {
+    "id": 9,
+    "nama": "Kentang goreng",
+    "kategori": "Makanan",
+    "harga": 5000,
+    "stok": 20
+  },
+  {
+    "id": 10,
+    "nama": "Tahu kocek foam (kecil)",
+    "kategori": "Makanan",
+    "harga": 6000,
+    "stok": 15
+  },
+  {
+    "id": 11,
+    "nama": "Tahu kocek foam (besar)",
+    "kategori": "Makanan",
+    "harga": 10000,
+    "stok": 15
+  },
+  {
+    "id": 12,
+    "nama": "Mix platter",
+    "kategori": "Makanan",
+    "harga": 12000,
+    "stok": 10
+  },
+  {
+    "id": 13,
+    "nama": "Kebab",
+    "kategori": "Makanan",
+    "harga": 8000,
+    "stok": 20
+  },
+  {
+    "id": 14,
+    "nama": "Nasi jagung",
+    "kategori": "Makanan",
+    "harga": 10000,
+    "stok": 15
+  },
+  {
+    "id": 15,
+    "nama": "Es teh solo",
+    "kategori": "Minuman",
+    "harga": 4000,
+    "stok": 30
+  },
+  {
+    "id": 16,
+    "nama": "Es lemontea",
+    "kategori": "Minuman",
+    "harga": 5000,
+    "stok": 25
+  },
+  {
+    "id": 17,
+    "nama": "Es Thai tea (kecil)",
+    "kategori": "Minuman",
+    "harga": 5000,
+    "stok": 20
+  },
+  {
+    "id": 18,
+    "nama": "Es Thai tea (besar)",
+    "kategori": "Minuman",
+    "harga": 7000,
+    "stok": 20
+  },
+  {
+    "id": 19,
+    "nama": "Es teh hijau (kecil)",
+    "kategori": "Minuman",
+    "harga": 5000,
+    "stok": 20
+  },
+  {
+    "id": 20,
+    "nama": "Es teh hijau (besar)",
+    "kategori": "Minuman",
+    "harga": 7000,
+    "stok": 20
+  },
+  {
+    "id": 21,
+    "nama": "Es bunga telang lemon (kecil)",
+    "kategori": "Minuman",
+    "harga": 5000,
+    "stok": 15
+  },
+  {
+    "id": 22,
+    "nama": "Es bunga telang lemon (besar)",
+    "kategori": "Minuman",
+    "harga": 7000,
+    "stok": 15
+  },
+  {
+    "id": 23,
+    "nama": "Es bunga telang milk (kecil)",
+    "kategori": "Minuman",
+    "harga": 5000,
+    "stok": 15
+  },
+  {
+    "id": 24,
+    "nama": "Es bunga telang milk (besar)",
+    "kategori": "Minuman",
+    "harga": 7000,
+    "stok": 15
+  },
+  {
+    "id": 25,
+    "nama": "Es jeruk",
+    "kategori": "Minuman",
+    "harga": 5000,
+    "stok": 25
+  },
+  {
+    "id": 26,
+    "nama": "Pop ice",
+    "kategori": "Minuman",
+    "harga": 5000,
+    "stok": 25
+  },
+  {
+    "id": 27,
+    "nama": "Es capcin",
+    "kategori": "Minuman",
+    "harga": 5000,
+    "stok": 25
+  },
+  {
+    "id": 28,
+    "nama": "Es fruit soda blue Curacao (kecil)",
+    "kategori": "Minuman",
+    "harga": 5000,
+    "stok": 20
+  },
+  {
+    "id": 29,
+    "nama": "Es fruit soda blue Curacao (besar)",
+    "kategori": "Minuman",
+    "harga": 7000,
+    "stok": 20
+  },
+  {
+    "id": 30,
+    "nama": "Es fruit soda strawberry (kecil)",
+    "kategori": "Minuman",
+    "harga": 5000,
+    "stok": 20
+  },
+  {
+    "id": 31,
+    "nama": "Es fruit soda strawberry (besar)",
+    "kategori": "Minuman",
+    "harga": 7000,
+    "stok": 20
+  },
+  {
+    "id": 32,
+    "nama": "Es fruit soda melon (kecil)",
+    "kategori": "Minuman",
+    "harga": 5000,
+    "stok": 20
+  },
+  {
+    "id": 33,
+    "nama": "Es fruit soda melon (besar)",
+    "kategori": "Minuman",
+    "harga": 7000,
+    "stok": 20
+  },
+  {
+    "id": 34,
+    "nama": "Es podeng",
+    "kategori": "Minuman",
+    "harga": 10000,
+    "stok": 15
+  },
+  {
+    "id": 35,
+    "nama": "Es pisjo",
+    "kategori": "Minuman",
+    "harga": 10000,
+    "stok": 14
+  },
+  {
+    "id": 36,
+    "nama": "Es teh rempah (rimpang)",
+    "kategori": "Minuman",
+    "harga": 5000,
+    "stok": 0
+  },
+  {
+    "id": 37,
+    "nama": "Snack box",
+    "kategori": "Paket",
+    "harga": 0,
+    "stok": 10
+  },
+  {
+    "id": 38,
+    "nama": "Nasi box",
+    "kategori": "Paket",
+    "harga": 0,
+    "stok": 10
+  }
+]
